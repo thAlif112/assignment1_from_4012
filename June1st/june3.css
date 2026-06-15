@@ -1,0 +1,30 @@
+.top p{
+    /* height: 100px;
+    width: 100px;
+    border: 2px blue solid; */
+    background-color: #ffe4c4;
+    padding: 10px;
+    margin: 15px;
+    border-radius: 5px;
+    box-shadow: 3px 4px 5px gray;
+}
+.middle p{
+    /* height: 100px;
+    width: 100px;
+    border: 2px blue solid; */
+    background-color: rgb(195, 159, 159);
+    padding: 10px;
+    margin: 15px;
+    border-radius: 5px;
+    box-shadow: 3px 4px 5px gray;
+}
+
+.top{
+    
+    display: flex;
+}
+
+.middle{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
